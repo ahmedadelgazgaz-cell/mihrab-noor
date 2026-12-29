@@ -1,1 +1,7 @@
-{"versionCode":107,"versionName":"7.4.7","apkUrl":"https://github.com/ahmedadelgazgaz-cell/mihrab-noor/releases/download/v7.4.7/mihrab-noor-7.4.7.apk","sha256":"4e0d7fd73d12496539f848412934f5ff0430e3af02e09c24b50f11920adaa1a4","notes":"قلب الهاتف أو زر الصوت يُسكت الأذان، وصوت الأذان مستقل عن منبه الهاتف بمنزلق خاص."}
+{
+  "versionCode": 115,
+  "versionName": "7.4.15",
+  "apkUrl": "https://github.com/ahmedadelgazgaz-cell/mihrab-noor/releases/download/v7.4.15/mihrab-noor-7.4.15.apk",
+  "sha256": "be8645705b13c38232e09e4beea1e965131992d36c33f204d631b1e3291ff868",
+  "notes": "أجرينا بعض التحسينات على التطبيق ليكون أفضل وأسهل في الاستخدام. جزاكم الله خيرًا، ونسألكم الدعاء"
+}
